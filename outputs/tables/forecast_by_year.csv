@@ -1,0 +1,13 @@
+target_year,model,rmse
+2024,persistence,0.1318
+2024,linear_trend,0.1538
+2024,xgboost,0.1278
+2024,lstm,0.1337
+2025,persistence,0.0965
+2025,linear_trend,0.1149
+2025,xgboost,0.1165
+2025,lstm,0.0978
+2026,persistence,0.1153
+2026,linear_trend,0.1407
+2026,xgboost,0.113
+2026,lstm,0.1138

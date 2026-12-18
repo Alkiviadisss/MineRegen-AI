@@ -1,0 +1,5 @@
+comparison,macro_f1_difference,diff_95ci_low,diff_95ci_high,mcnemar_p,main_right_other_wrong,main_wrong_other_right,wilcoxon_p_5folds,mcnemar_p_holm
+transformer vs rule,0.2125,0.1841,0.2409,0.0,412,180,0.0625,0.0
+transformer vs random_forest,0.0295,0.0054,0.0528,0.8323,181,176,0.3125,1.0
+transformer vs xgboost,-0.0017,-0.0227,0.0195,0.6434,184,194,0.8125,1.0
+transformer vs lstm,0.0158,-0.0035,0.0349,0.913,169,166,0.4375,1.0

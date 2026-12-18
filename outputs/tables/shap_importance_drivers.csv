@@ -1,0 +1,8 @@
+feature,mean_abs_shap
+ndvi_start,0.0073553235
+elevation,0.0028663985
+slope,0.0028324618
+mean_precip,0.0023961847
+eastness,0.0013282553
+northness,0.0012686072
+mean_temp,0.0011147023

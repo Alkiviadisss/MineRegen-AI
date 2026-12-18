@@ -1,0 +1,112 @@
+project:
+  gee_project: "mineregen-ai"
+  drive_folder: "MineRegen"
+  random_seed: 42 
+
+paths:
+  raw: "data/raw"
+  processed: "data/processed"
+  tables: "outputs/tables"
+  figures: "outputs/figures"
+  models: "outputs/models"
+  study_area: "data/study_area.geojson"
+  best_params: "outputs/models/best_params.yaml"
+
+data:
+  years: [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]
+  label_year: 2025
+  test_year: 2018
+  months: [4, 5, 6, 7, 8, 9, 10]
+  summer_months: [6, 7, 8] 
+  bands: ["B2", "B3", "B4", "B8", "B11", "B12"]
+  indices: ["NDVI", "NDMI", "BSI"]
+  weather: ["precip", "temp"]
+  static: ["elevation", "slope", "aspect"]
+  nodata: -9999
+  cloud_score_threshold: 0.60    
+  grid_scale_m: 100             
+  classes:
+    - bare
+    - sparse_veg
+    - grass_shrub
+    - forest
+    - water
+    - solar
+  exclude_from_recovery: ["water", "solar"]
+
+  sampling:
+    points_per_class_per_mine_polygon: 40
+    points_per_class_per_reference_polygon: 15
+    min_confidence: 2
+    min_distance_m: 30
+    block_size_m: 2000
+    n_folds: 5
+
+stats:
+  alpha: 0.05
+  min_years_for_trend: 6
+  recovery_thresholds: {recovered: 0.8, partial: 0.5}
+  bootstrap_iterations: 1000
+
+baselines:
+  random_forest: {n_estimators: 500, max_features: "sqrt", min_samples_leaf: 1}
+  xgboost: {n_estimators: 400, max_depth: 6, learning_rate: 0.05, subsample: 0.8, colsample_bytree: 0.8}
+  rule_ndvi_thresholds: {water: 0.0, bare: 0.15, sparse_veg: 0.30, grass_shrub: 0.50}
+
+deep:
+  seeds: [0, 1, 2]
+  batch_size: 64
+  max_epochs: 100
+  patience: 10            
+  learning_rate: 0.001
+  weight_decay: 0.01
+  val_fraction: 0.15         
+  lstm: {hidden: 64, layers: 2, dropout: 0.2}
+  transformer: {d_model: 64, heads: 4, blocks: 3, mlp_dim: 128, dropout: 0.1}
+
+tuning:
+  n_trials: 25
+  inner_folds: 3
+  seed: 42
+  use_for_final_models: true
+  space:
+    random_forest:
+      max_features: {type: categorical, choices: ["sqrt", 0.2, 0.4]}
+      min_samples_leaf: {type: int, low: 1, high: 5}
+    xgboost:
+      n_estimators: {type: int, low: 200, high: 1000, step: 100}
+      max_depth: {type: int, low: 3, high: 8}
+      learning_rate: {type: float, low: 0.01, high: 0.2, log: true}
+      subsample: {type: float, low: 0.6, high: 1.0}
+      colsample_bytree: {type: float, low: 0.6, high: 1.0}
+    lstm:
+      learning_rate: {type: float, low: 0.0003, high: 0.003, log: true}
+      weight_decay: {type: categorical, choices: [0.01, 0.05]}
+      dropout: {type: categorical, choices: [0.1, 0.2, 0.3]}
+      hidden: {type: categorical, choices: [32, 64]}
+      layers: {type: categorical, choices: [1, 2]}
+    transformer:
+      learning_rate: {type: float, low: 0.0003, high: 0.003, log: true}
+      weight_decay: {type: categorical, choices: [0.01, 0.05]}
+      dropout: {type: categorical, choices: [0.1, 0.2, 0.3]}
+      d_model: {type: categorical, choices: [32, 64]}
+      blocks: {type: categorical, choices: [1, 2, 3]}
+
+ablation:
+  full: {}
+  no_positional_encoding: {use_pos_enc: false}
+  no_weather: {use_weather: false}
+  no_terrain: {use_static: false}
+  ndvi_only: {spectral: ["NDVI"]}
+  three_months: {months: [6, 7, 8]}
+  one_block: {blocks: 1}
+
+robustness:
+  missing_months: [0, 1, 2, 3]
+
+forecast:
+  history_years: 4
+  last_train_target_year: 2023
+
+maps:
+  model: "transformer"
