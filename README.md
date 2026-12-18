@@ -6,7 +6,7 @@ MineRegen-AI maps what the open-cast lignite mines of the Ptolemaida–Amyntaio 
 
 Five classifiers are compared under spatially blocked cross-validation: an NDVI rule, Random Forest, XGBoost, an LSTM and a Transformer.
 
-> Authors: Alkiviadis Agrogiannhs, Konstantinos Panytsidis. Department of Management Science and Technology, University of Western Macedonia.
+> First Author: Alkiviadis Agrogiannhs, Co-Author: Prof Konstantinos Panytsidis. Department of Management Science and Technology, University of Western Macedonia.
 
 ---
 
