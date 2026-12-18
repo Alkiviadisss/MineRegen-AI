@@ -1,0 +1,16 @@
+numpy
+pandas
+scipy
+scikit-learn
+xgboost
+torch
+shap
+Optuna
+pymannkendall
+statsmodels
+matplotlib
+seaborn
+pyyaml
+joblib
+earthengine-api   
+psutil
