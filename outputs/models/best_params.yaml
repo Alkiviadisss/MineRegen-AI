@@ -1,0 +1,21 @@
+random_forest:
+  max_features: 0.4
+  min_samples_leaf: 5
+xgboost:
+  n_estimators: 200
+  max_depth: 3
+  learning_rate: 0.03373630260261237
+  subsample: 0.7486887206910258
+  colsample_bytree: 0.9142228039152482
+lstm:
+  learning_rate: 0.0009723758817273982
+  weight_decay: 0.05
+  dropout: 0.1
+  hidden: 64
+  layers: 1
+transformer:
+  learning_rate: 0.00041499749925659886
+  weight_decay: 0.01
+  dropout: 0.1
+  d_model: 64
+  blocks: 3

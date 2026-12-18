@@ -1,0 +1,6 @@
+model,parameters_or_tree_nodes,train_time_s,inference_ms_per_1000,peak_memory_mb,model_size_mb,epochs
+rule,0,0.0,3.892,,0.0,0.0
+random_forest,296980,1.278,386.696,472.477,32.166,0.0
+xgboost,83790,7.976,43.846,472.477,4.231,0.0
+lstm,57798,3.502,22.75,472.477,0.224,29.733
+transformer,106694,7.971,36.533,472.996,0.421,19.933

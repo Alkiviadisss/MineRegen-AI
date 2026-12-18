@@ -1,0 +1,7 @@
+class,true_positive,false_positive,false_negative
+bare,396,107,178
+sparse_veg,193,302,170
+grass_shrub,179,112,254
+forest,257,137,81
+water,104,27,21
+solar,45,35,16

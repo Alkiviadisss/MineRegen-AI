@@ -1,0 +1,5 @@
+model,rmse,mae,r2,RMSE skill score (vs. persistence),rmse_sd_over_seeds
+persistence,0.1154,0.0728,0.7655,0.0,
+linear_trend,0.1374,0.0899,0.6676,-0.1905,
+xgboost,0.1192,0.0797,0.7498,-0.033,0.0005
+lstm,0.116,0.077,0.7631,-0.0052,0.0036

@@ -1,0 +1,19 @@
+setting,value
+Loss,Cross-entropy with inverse-frequency class weights
+Optimizer,AdamW
+Learning rate,0.001
+LR schedule,Cosine annealing
+Weight decay,0.01
+Batch size,64
+Max epochs,100
+Early stopping,"val macro-F1, patience 10"
+Validation split,15% of training blocks
+Seeds,"[0, 1, 2]"
+Transformer d_model / heads / blocks / MLP,64 / 4 / 3 / 128
+Transformer dropout,0.1
+LSTM hidden / layers / dropout,64 / 2 / 0.2
+Random Forest,"{'n_estimators': 500, 'max_features': 'sqrt', 'min_samples_leaf': 1}"
+XGBoost,"{'n_estimators': 400, 'max_depth': 6, 'learning_rate': 0.05, 'subsample': 0.8, 'colsample_bytree': 0.8}"
+Input,7 months x 11 variables + 4 terrain
+Normalisation,"z-score per variable, fitted on training data only"
+Hardware,CPU — CPU

@@ -1,0 +1,12 @@
+item,value
+Labelled points (after cleaning),1894
+Mine points,1400
+Reference (never-mined) points,494
+Mine groups,5
+Spatial blocks,71
+Classes,6
+Time steps (months),7
+Monthly variables,11
+Static variables,4
+Total input features (flattened),81
+Target variable,land-cover class in 2025
