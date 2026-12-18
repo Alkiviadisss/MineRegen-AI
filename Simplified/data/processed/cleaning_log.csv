@@ -1,0 +1,10 @@
+year,rule,removed
+2025,unknown or empty class,0
+2025,confidence < 2,0
+2025,closer than 30 m to another point,309
+2025,no cloud-free month at all,0
+2025,missing terrain value,0
+2018,unknown or empty class,0
+2018,closer than 30 m to another point,13
+2018,no cloud-free month at all,0
+2018,missing terrain value,0
