@@ -2,13 +2,13 @@
  
 **A multi-model machine and deep learning framework for monitoring post-lignite mine recovery from Sentinel-2 time series.**
  
-This repository accompanies the research article *"MineRegen-AI: A Multi-Model Machine and Deep Learning Framework for Monitoring Post-Lignite Mine Recovery from Sentinel-2 Time Series"* (in preparation, IEEE format).
+This repository accompanies the research article *"MineRegen-AI: A Multi-Model Machine and Deep Learning Framework for Monitoring Post-Lignite Mine Recovery from Sentinel-2 Time Series"*.
  
 The open-cast lignite mines of the Ptolemaida–Amyntaio basin in Western Macedonia, Greece, are moving from extraction to rehabilitation. There is, however, no consistent record of what the mined land is turning into. MineRegen-AI maps land cover on five mines (10,822 ha) every year from 2017 to 2026. It also measures how far vegetation on each mine has recovered compared with nearby land that was never mined.
  
 The pipeline uses only free data (Sentinel-2, ERA5-Land, Copernicus DEM) through Google Earth Engine (Gorelick et al., 2017) and runs on a normal CPU. Five classifiers are compared under spatially blocked, nested cross-validation: an NDVI rule, Random Forest, XGBoost, an LSTM and a Transformer encoder.
  
-> **Authors:** Alkiviadis Agrogiannhs (corresponding author, alkiviadisagrogiannhs@gmail.com) and Prof. Konstantinos Panytsidis (kpanytsidis@uowm.gr), Department of Management Science and Technology, University of Western Macedonia, Greece.
+> **Authors:** Alkiviadis Agrogiannhs (First Author, alkiviadisagrogiannhs@gmail.com) and Prof. Konstantinos Panytsidis (Co-Author, kpanytsidis@uowm.gr), Department of Management Science and Technology, University of Western Macedonia, Greece.
 > **Repository:** https://github.com/Alkiviadisss/MineRegen-AI
  
 ---
@@ -534,12 +534,10 @@ LLMs have been shown to annotate text reliably (Gilardi et al., 2023). This proj
  
 ## Citation
  
-The research article is in preparation. Until it is published, please cite:
  
 ```
 Agrogiannhs, A., & Panytsidis, K. (2026). MineRegen-AI: A Multi-Model Machine and Deep Learning
-Framework for Monitoring Post-Lignite Mine Recovery from Sentinel-2 Time Series [Manuscript in
-preparation]. Department of Management Science and Technology, University of Western Macedonia.
+Framework for Monitoring Post-Lignite Mine Recovery from Sentinel-2 Time Series. Department of Management Science and Technology, University of Western Macedonia.
 https://github.com/Alkiviadisss/MineRegen-AI
 ```
  
