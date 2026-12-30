@@ -546,15 +546,14 @@ https://github.com/Alkiviadisss/MineRegen-AI
 Training labels for 1,393 points were drafted with a large language model and partly verified by the authors, as described in [Labels](#labels). A generative AI tool (Claude, Anthropic) was used to help edit and review the text of the paper and to check the bibliography. It was not used to produce or change any data, analysis or result.
  
 ## License and data attribution
- 
-The code license is still to be chosen by the authors (MIT is a common choice; add a `LICENSE` file). The data sources keep their own terms:
- 
-- **Sentinel-2:** contains modified Copernicus Sentinel data, used under the Copernicus Sentinel Data Terms and Conditions.
-- **Cloud Score+ and ESA WorldCover:** CC BY 4.0.
-- **ERA5-Land:** Copernicus Climate Change Service (C3S) Climate Data Store.
-- **Copernicus DEM:** © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
-- **OpenStreetMap:** © OpenStreetMap contributors, Open Database License (ODbL).
-- **Esri World Imagery** (used for digitising only): Sources: Esri, Maxar, Earthstar Geographics, and the GIS User Community.
+
+This repository is released under the [MIT License](LICENSE), © 2026 Alkiviadis Agrogiannhs.
+
+Exception: `data/study_area.geojson` contains data derived from OpenStreetMap and is available under the
+[Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/), © OpenStreetMap contributors.
+
+Third-party data used by the pipeline (Copernicus Sentinel-2, ERA5-Land, Copernicus DEM, Cloud Score+,
+ESA WorldCover, Esri World Imagery) keep their own terms; see Data and Code Availability above.
  
 ---
  
