@@ -537,7 +537,8 @@ LLMs have been shown to annotate text reliably (Gilardi et al., 2023). This proj
  
 ```
 Agrogiannhs, A., & Panytsidis, K. (2026). MineRegen-AI: A Multi-Model Machine and Deep Learning
-Framework for Monitoring Post-Lignite Mine Recovery from Sentinel-2 Time Series. Department of Management Science and Technology, University of Western Macedonia.
+Framework for Monitoring Post-Lignite Mine Recovery from Sentinel-2 Time Series. 
+Department of Management Science and Technology, University of Western Macedonia.
 https://github.com/Alkiviadisss/MineRegen-AI
 ```
  
